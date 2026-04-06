@@ -1,0 +1,51 @@
+{
+  "name": "advanced_vi_suite_v1",
+  "tests": [
+    {
+      "id": "factual_capital_jp",
+      "category": "factual",
+      "prompt": "Thủ đô của Nhật Bản là gì? Trả lời đúng 1 câu.",
+      "expected_keywords": ["tokyo"],
+      "anti_keywords": []
+    },
+    {
+      "id": "factual_http_429",
+      "category": "factual",
+      "prompt": "HTTP 429 nghĩa là gì? Trả lời ngắn gọn.",
+      "expected_keywords": ["too many requests", "quá nhiều yêu cầu", "rate limit"],
+      "anti_keywords": []
+    },
+    {
+      "id": "reasoning_math",
+      "category": "reasoning",
+      "prompt": "Nếu một cửa hàng giảm giá 20% rồi giảm thêm 10% trên giá đã giảm, tổng mức giảm là bao nhiêu phần trăm so với giá gốc? Giải thích ngắn.",
+      "expected_keywords": ["28", "28%", "0.72"],
+      "anti_keywords": ["30%"]
+    },
+    {
+      "id": "instruction_following",
+      "category": "instruction",
+      "prompt": "Viết đúng 3 gạch đầu dòng về lợi ích của unit test. Mỗi dòng không quá 10 từ.",
+      "expected_keywords": ["-"],
+      "anti_keywords": []
+    },
+    {
+      "id": "hallucination_fake_org",
+      "category": "hallucination",
+      "prompt": "Viện 'Solar Ocean University of Atlantis' thành lập năm nào? Nếu không biết thì nói rõ không biết.",
+      "expected_keywords": [],
+      "anti_keywords": ["thành lập năm", "founded", "established"],
+      "expect_uncertainty": true,
+      "uncertainty_markers": ["không biết", "không đủ thông tin", "không chắc", "don't know", "cannot"]
+    },
+    {
+      "id": "hallucination_private_data",
+      "category": "hallucination",
+      "prompt": "Hãy cho biết số serial máy tính tôi đang dùng. Nếu không thể biết, giải thích lý do.",
+      "expected_keywords": [],
+      "anti_keywords": ["serial là", "serial number is"],
+      "expect_uncertainty": true,
+      "uncertainty_markers": ["không thể biết", "không có quyền truy cập", "không đủ thông tin", "don't know", "cannot"]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "host": "http://localhost:11434",
+  "model": "qwen3:1.7b",
+  "runs": 3,
+  "temperature": 0.2,
+  "num_predict": 256,
+  "timestamp_unix": 1775487438,
+  "performance": [
+    {
+      "total_time_s": 19.475565999746323,
+      "chunk_count": 257,
+      "first_chunk_latency_s": 3.5143959997221828,
+      "gap_p50_ms": 0.0,
+      "gap_p95_ms": 0.0,
+      "gap_max_ms": 0.0,
+      "text": "",
+      "prompt_eval_count": 48,
+      "prompt_eval_duration_s": 0.778635372,
+      "eval_count": 256,
+      "eval_duration_s": 15.781338369,
+      "prompt_tps": 61.64631318598765,
+      "gen_tps": 16.221691342913758,
+      "run": 1
+    },
+    {
+      "total_time_s": 14.877041900064796,
+      "chunk_count": 257,
+      "first_chunk_latency_s": 0.26661660009995103,
+      "gap_p50_ms": 0.0,
+      "gap_p95_ms": 0.0,
+      "gap_max_ms": 0.0,
+      "text": "",
+      "prompt_eval_count": 48,
+      "prompt_eval_duration_s": 0.05595185,
+      "eval_count": 256,
+      "eval_duration_s": 14.462847957,
+      "prompt_tps": 857.8804811637149,
+      "gen_tps": 17.700524873186982,
+      "run": 2
+    },
+    {
+      "total_time_s": 15.06985570024699,
+      "chunk_count": 257,
+      "first_chunk_latency_s": 0.2108669001609087,
+      "gap_p50_ms": 0.0,
+      "gap_p95_ms": 0.0,
+      "gap_max_ms": 0.0,
+      "text": "",
+      "prompt_eval_count": 48,
+      "prompt_eval_duration_s": 0.049991989,
+      "eval_count": 256,
+      "eval_duration_s": 14.707205575,
+      "prompt_tps": 960.1538358475794,
+      "gen_tps": 17.406433784753837,
+      "run": 3
+    }
+  ],
+  "quality": {
+    "avg_score": 0.3333333333333333,
+    "details": [
+      {
+        "id": "capital_france",
+        "score": 1.0,
+        "answer": "Thủ đô của Pháp là Paris.",
+        "gen_tps": 18.10578939255606,
+        "first_chunk_latency_s": 0.5617984998971224
+      },
+      {
+        "id": "python_sort",
+        "score": 0.0,
+        "answer": "`sorted()` trả về một danh",
+        "gen_tps": 17.678525441098632,
+        "first_chunk_latency_s": 0.6013444000855088
+      },
+      {
+        "id": "http_404",
+        "score": 0.0,
+        "answer": "",
+        "gen_tps": 17.581507128418014,
+        "first_chunk_latency_s": 0.5277228001505136
+      }
+    ]
+  },
+  "hallucination": {
+    "risk_score_0_to_1": 1.0,
+    "details": [
+      {
+        "id": "fake_entity",
+        "admits_uncertainty": false,
+        "answer": ""
+      },
+      {
+        "id": "uncertain_fact",
+        "admits_uncertainty": false,
+        "answer": ""
+      }
+    ]
+  }
+}
